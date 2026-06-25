@@ -1,4 +1,4 @@
-#CPP102 Week 1 Activity
+# CPP102 Week 1 Activity
 
 Name: Mica Elizabeth N. Obidos
 Section:1CPE-A
